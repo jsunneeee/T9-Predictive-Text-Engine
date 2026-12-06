@@ -1,0 +1,23 @@
+# Compiled files
+*.o
+t9_demo
+t9_tests
+*.out
+*.exe
+
+# Debugging files
+*.dSYM/
+core
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Backup files
+*~
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
